@@ -1,43 +1,86 @@
-[![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fabdullahshafiq-20%2Fabdullahshafiq-20&label=Visitors&labelColor=%23545a61&countColor=%23bef9c6&style=flat&labelStyle=upper)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fabdullahshafiq-20%2Fabdullahshafiq-20)
+<div align="center">
 
-![link](https://github.com/abdullahshafiq-20/abdullahshafiq-20/blob/main/sources/banner.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif">
+  <img src="assets/hero-light.gif" alt="Pixel art animation of someone coding under a tree beside a lake and mountains" width="100%">
+</picture>
 
+# Abdullah Shafiq
 
-<br> <br>
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=46&duration=4000&pause=1000&color=02AB9E&center=true&vCenter=true&width=1100&lines=Hey%2C+Folks!;I+am+Abdullah+Shafiq;Nice+to+meet+you!)](https://git.io/typing-svg)
-<br><br>
+**AI Engineer at Trimline Tech** · Karachi, Pakistan
 
-<p align=center>- I am currently working on a project called "viewCracker" which would crack interview for you!. </p>
+[Portfolio](https://abdullahshafiq.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdullah-shafiq-158073234/) · [Email](mailto:as053266@gmail.com) · [Resume](https://resume-tex-cyan.vercel.app)
 
-<p align=center>- 👨‍💻 All of my projects are available: <a href="https://abdullahshafiq.tech/"><img src="https://res.cloudinary.com/dkb1rdtmv/image/upload/v1725112038/logo_buw83l.png" width=20px height=20px align=center /></a></p>
+<sub>That scene is a loop of the one on my <a href="https://abdullahshafiq.vercel.app">portfolio</a>, where it follows your clock and reacts to the mouse.</sub>
 
-<p align=center>- 💬 Ask me about <b>Myself</b></p>
+</div>
 
-<p align=center>- 📫 How to reach me <a href="mailto:as053266@gmail.com">Abdullah Shafiq</a></p>
+## Right now
 
-<p align=center>- ⚡ Fun fact <b>OOP's</b></p>
+- Building the AI services behind **Sawda** and **PowerPresent** at Trimline Tech: retrieval over company data, email inquiry routing, and slide-deck generation.
+- Shipping **[Knowlagram](https://knowlagram.vercel.app)**, which makes saved Instagram reels searchable by meaning.
+- First author of **MMIA**, a four-track multimodal interview-assessment pipeline (Pearson r = 0.92 against human recruiters). [Paper on Zenodo](https://zenodo.org/records/22095264).
 
-<br>
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/abdullah-shafiq-158073234" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdullah-shafiq-158073234" height="30" width="40" /></a>
-<a href="https://fb.com/abdullah.shafiq.370" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="abdullah.shafiq.370" height="30" width="40" /></a>
-<a href="https://instagram.com/abdullahshafiq_20" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abdullahshafiq_20" height="30" width="40" /></a>
-<a href="https://abdullahshafiq.tech/" target="blank"><img align="center" src="https://res.cloudinary.com/dkb1rdtmv/image/upload/v1725112038/logo_buw83l.png" alt="abdullah-shafiq-158073234" height="35" width="35" /></a>
-<a href="https://medium.com/@as053266" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@as053266" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/as053266" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="as053266" height="30" width="40" /></a>
-</p>
-<br>
+## Featured
 
-<h3 align="center">🔥Languages and Skills🔥</h3>
-<p align="center"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://knowlagram.vercel.app"><img src="assets/knowlagram.jpg" alt="Knowlagram sign-in page"></a>
+      <br><b><a href="https://knowlagram.vercel.app">Knowlagram</a></b>
+      <br>Saved reels, searchable by meaning. It pulls out captions, speech and on-screen text, and an LLM files each one.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdullahshafiq-20/ResumeTex"><img src="https://cdn.sanity.io/images/mmt9ixvd/production/62a0569d50b9b30682ad365a99a3977188b41e91-1920x1080.png?w=640&fit=max&auto=format" alt="ResumeTex"></a>
+      <br><b><a href="https://github.com/abdullahshafiq-20/ResumeTex">ResumeTex</a></b>
+      <br>Turns a PDF résumé into a clean LaTeX document. Open source.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdullahshafiq-20/local-toolbox"><img src="assets/local-toolbox.jpg" alt="Local Toolbox image tools"></a>
+      <br><b><a href="https://github.com/abdullahshafiq-20/local-toolbox">Local Toolbox</a></b>
+      <br>File utilities that run on your own machine: images, PDFs, documents, audio and video.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://social-transcription-engine.vercel.app"><img src="assets/social-transcription-engine.jpg" alt="Social Transcription Engine home page"></a>
+      <br><b><a href="https://social-transcription-engine.vercel.app">Social Transcription Engine</a></b>
+      <br>Video link in, timestamped transcript out (TXT, SRT, VTT). Existing captions first, Whisper when there are none.
+    </td>
+  </tr>
+</table>
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=abdullahshafiq-20&show_icons=true&theme=github_dark)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=abdullahshafiq-20&theme=github_dark)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abdullahshafiq-20&layout=compact&theme=github_dark)
+<details>
+<summary><b>More projects</b></summary>
 
+- **[Intervify](https://res.cloudinary.com/dkb1rdtmv/image/upload/v1779119996/CareerLiaison_gqdde2.pdf)**: university recruitment platform that uses MMIA scoring (my final year project)
+- **[Instagram Reel API](https://github.com/abdullahshafiq-20/insta_reel_scraper)**: reel metadata and transcripts as plain JSON
+- **[Economic Event Signal Generator](https://github.com/abdullahshafiq-20/web_crawler_forex_signal_gen)**: scrapes economic calendars and drafts signals
+- **[Finenzo](https://finenzo.vercel.app)**: mobile-first personal finance PWA
+- **[Workflow Visualizer](https://json-to-n8n-visualization.vercel.app)**: n8n automation workflows as diagrams
+- **[CalWall](https://github.com/abdullahshafiq-20/calwall)**: calendar wallpapers that update themselves ([live](https://calwall.vercel.app))
+- **[XAI Job Matching](https://github.com/abdullahshafiq-20/Rule-Based-XAI)** and **[Expert Matching](https://github.com/abdullahshafiq-20/Expert-Matching-System-NLP)**: matching systems that explain their scores
 
+More on the [portfolio](https://abdullahshafiq.vercel.app/projects).
 
+</details>
 
+## My year on GitHub
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdullahshafiq-20/abdullahshafiq-20/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/abdullahshafiq-20/abdullahshafiq-20/output/github-snake.svg" alt="A snake eating my GitHub contribution graph" width="100%">
+</picture>
+
+<sub>Regenerated every 12 hours by a GitHub Action.</sub>
+
+## Tools
+
+- **AI:** LLM applications · LangGraph · RAG and vector search · structured outputs · Whisper
+- **Backend:** Python (FastAPI) · Node.js · PostgreSQL · MongoDB · Redis
+- **Frontend:** React · Next.js · TypeScript · Tailwind CSS
+- **Infrastructure:** Docker · GitHub Actions · nginx · Vercel
+
+## Get in touch
+
+[as053266@gmail.com](mailto:as053266@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdullah-shafiq-158073234/) · [abdullahshafiq.vercel.app](https://abdullahshafiq.vercel.app)

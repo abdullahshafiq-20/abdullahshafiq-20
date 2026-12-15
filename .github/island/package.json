@@ -1,0 +1,13 @@
+{
+  "name": "island-capture",
+  "private": true,
+  "type": "module",
+  "description": "Records the contribution island on abdullahshafiq.vercel.app as GIFs for the profile README.",
+  "scripts": {
+    "capture": "node capture.mjs"
+  },
+  "dependencies": {
+    "gifenc": "1.0.3",
+    "puppeteer-core": "26.2.0"
+  }
+}

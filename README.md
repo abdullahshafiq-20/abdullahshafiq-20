@@ -67,12 +67,14 @@ More on the [portfolio](https://abdullahshafiq.vercel.app/projects).
 
 ## My year on GitHub
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdullahshafiq-20/abdullahshafiq-20/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/abdullahshafiq-20/abdullahshafiq-20/output/github-snake.svg" alt="A snake eating my GitHub contribution graph" width="100%">
-</picture>
+<a href="https://abdullahshafiq.vercel.app/#activity">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdullahshafiq-20/abdullahshafiq-20/output/island-dark.gif">
+    <img src="https://raw.githubusercontent.com/abdullahshafiq-20/abdullahshafiq-20/output/island-light.gif" alt="My GitHub contributions drawn as a pixel city on a floating island: each building is a day" width="100%">
+  </picture>
+</a>
 
-<sub>Regenerated every 12 hours by a GitHub Action.</sub>
+<sub>Every building is a day. This is recorded from my <a href="https://abdullahshafiq.vercel.app/#activity">portfolio</a> every 12 hours; there you can hover a day, replay the year and filter by month.</sub>
 
 ## Tools
 
